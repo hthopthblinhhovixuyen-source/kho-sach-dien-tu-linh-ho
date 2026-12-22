@@ -1,0 +1,15 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {validateCatalog,filter,backup,parseBackup,validateBook} from './model.js';
+const rows=validateCatalog(JSON.parse(readFileSync(new URL('./books.json',import.meta.url),'utf8')));
+assert.equal(rows.length,107);
+assert.equal(rows.filter(x=>x.url==='#').length,28);
+assert.equal(filter(rows,'','Lớp 5').length,13);
+assert.deepEqual(parseBackup(JSON.stringify(backup(rows))),rows);
+assert.throws(()=>validateCatalog([...rows,rows[0]]));
+assert.throws(()=>validateBook({...rows[0],url:'javascript:alert(1)'}));
+assert.throws(()=>validateBook({...rows[0],url:'http://example.org'}));
+assert.throws(()=>validateBook({...rows[0],url:'https://u:p@example.org'}));
+assert.throws(()=>parseBackup(JSON.stringify(rows)));
+assert.throws(()=>validateBook({...rows[0],grade:'Lớp 9'}));
+console.log('PASS: 107 items, 28 pending, filter, round-trip backup, invalid URL, duplicate and invalid grade rejection');

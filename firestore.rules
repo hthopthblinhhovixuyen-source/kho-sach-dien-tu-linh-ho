@@ -1,0 +1,41 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function admin() {
+      return request.auth != null &&
+        request.auth.token.email_verified == true &&
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid));
+    }
+    function validCatalog() {
+      let x = request.resource.data;
+      return x.keys().hasOnly(['books','revision','updatedAt']) &&
+        x.keys().hasAll(['books','revision','updatedAt']) &&
+        x.books is list && x.books.size() <= 300 &&
+        x.revision is int && x.revision > 0 &&
+        x.updatedAt == request.time;
+    }
+    match /admins/{uid} {
+      allow get: if request.auth != null && request.auth.uid == uid;
+      allow list, write: if false;
+    }
+    match /catalog/current {
+      allow get: if true;
+      allow list, delete: if false;
+      allow create: if admin() && validCatalog() && request.resource.data.revision == 1;
+      allow update: if admin() && validCatalog() && request.resource.data.revision == resource.data.revision + 1;
+    }
+    match /audit/{event} {
+      allow read: if admin();
+      allow create: if admin() &&
+        request.resource.data.keys().hasOnly(['action','revision','uid','at','count']) &&
+        request.resource.data.keys().hasAll(['action','revision','uid','at','count']) &&
+        request.resource.data.uid == request.auth.uid &&
+        request.resource.data.at == request.time &&
+        request.resource.data.action is string && request.resource.data.action.size() <= 200 &&
+        request.resource.data.revision is int &&
+        request.resource.data.count is int && request.resource.data.count >= 0 && request.resource.data.count <= 300;
+      allow update, delete: if false;
+    }
+    match /{document=**} {allow read, write: if false;}
+  }
+}

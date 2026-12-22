@@ -1,0 +1,965 @@
+[
+  {
+    "grade": "Lớp 1",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Tiếng Việt 1 – Tập 1",
+    "icon": "📖",
+    "desc": "Sách giáo khoa lớp 1 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=1",
+    "id": "lh-001"
+  },
+  {
+    "grade": "Lớp 1",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Tiếng Việt 1 – Tập 2",
+    "icon": "📖",
+    "desc": "Sách giáo khoa lớp 1 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=1",
+    "id": "lh-002"
+  },
+  {
+    "grade": "Lớp 1",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Toán 1 – Tập 1",
+    "icon": "🔢",
+    "desc": "Sách giáo khoa lớp 1 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=1",
+    "id": "lh-003"
+  },
+  {
+    "grade": "Lớp 1",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Toán 1 – Tập 2",
+    "icon": "🔢",
+    "desc": "Sách giáo khoa lớp 1 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=1",
+    "id": "lh-004"
+  },
+  {
+    "grade": "Lớp 1",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Tự nhiên và Xã hội 1",
+    "icon": "🌱",
+    "desc": "Sách giáo khoa lớp 1 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=1",
+    "id": "lh-005"
+  },
+  {
+    "grade": "Lớp 1",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Đạo đức 1",
+    "icon": "❤️",
+    "desc": "Sách giáo khoa lớp 1 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=1",
+    "id": "lh-006"
+  },
+  {
+    "grade": "Lớp 1",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Âm nhạc 1",
+    "icon": "🎵",
+    "desc": "Sách giáo khoa lớp 1 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=1",
+    "id": "lh-007"
+  },
+  {
+    "grade": "Lớp 1",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Mĩ thuật 1",
+    "icon": "🎨",
+    "desc": "Sách giáo khoa lớp 1 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=1",
+    "id": "lh-008"
+  },
+  {
+    "grade": "Lớp 1",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Giáo dục thể chất 1",
+    "icon": "🏃",
+    "desc": "Sách giáo khoa lớp 1 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=1",
+    "id": "lh-009"
+  },
+  {
+    "grade": "Lớp 1",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Hoạt động trải nghiệm 1",
+    "icon": "⭐",
+    "desc": "Sách giáo khoa lớp 1 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=1",
+    "id": "lh-010"
+  },
+  {
+    "grade": "Lớp 2",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Tiếng Việt 2 – Tập 1",
+    "icon": "📖",
+    "desc": "Sách giáo khoa lớp 2 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=2",
+    "id": "lh-011"
+  },
+  {
+    "grade": "Lớp 2",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Tiếng Việt 2 – Tập 2",
+    "icon": "📖",
+    "desc": "Sách giáo khoa lớp 2 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=2",
+    "id": "lh-012"
+  },
+  {
+    "grade": "Lớp 2",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Toán 2 – Tập 1",
+    "icon": "🔢",
+    "desc": "Sách giáo khoa lớp 2 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=2",
+    "id": "lh-013"
+  },
+  {
+    "grade": "Lớp 2",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Toán 2 – Tập 2",
+    "icon": "🔢",
+    "desc": "Sách giáo khoa lớp 2 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=2",
+    "id": "lh-014"
+  },
+  {
+    "grade": "Lớp 2",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Tự nhiên và Xã hội 2",
+    "icon": "🌱",
+    "desc": "Sách giáo khoa lớp 2 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=2",
+    "id": "lh-015"
+  },
+  {
+    "grade": "Lớp 2",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Đạo đức 2",
+    "icon": "❤️",
+    "desc": "Sách giáo khoa lớp 2 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=2",
+    "id": "lh-016"
+  },
+  {
+    "grade": "Lớp 2",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Âm nhạc 2",
+    "icon": "🎵",
+    "desc": "Sách giáo khoa lớp 2 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=2",
+    "id": "lh-017"
+  },
+  {
+    "grade": "Lớp 2",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Mĩ thuật 2",
+    "icon": "🎨",
+    "desc": "Sách giáo khoa lớp 2 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=2",
+    "id": "lh-018"
+  },
+  {
+    "grade": "Lớp 2",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Giáo dục thể chất 2",
+    "icon": "🏃",
+    "desc": "Sách giáo khoa lớp 2 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=2",
+    "id": "lh-019"
+  },
+  {
+    "grade": "Lớp 2",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Hoạt động trải nghiệm 2",
+    "icon": "⭐",
+    "desc": "Sách giáo khoa lớp 2 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=2",
+    "id": "lh-020"
+  },
+  {
+    "grade": "Lớp 3",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Tiếng Việt 3 – Tập 1",
+    "icon": "📖",
+    "desc": "Sách giáo khoa lớp 3 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=3",
+    "id": "lh-021"
+  },
+  {
+    "grade": "Lớp 3",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Tiếng Việt 3 – Tập 2",
+    "icon": "📖",
+    "desc": "Sách giáo khoa lớp 3 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=3",
+    "id": "lh-022"
+  },
+  {
+    "grade": "Lớp 3",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Toán 3 – Tập 1",
+    "icon": "🔢",
+    "desc": "Sách giáo khoa lớp 3 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=3",
+    "id": "lh-023"
+  },
+  {
+    "grade": "Lớp 3",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Toán 3 – Tập 2",
+    "icon": "🔢",
+    "desc": "Sách giáo khoa lớp 3 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=3",
+    "id": "lh-024"
+  },
+  {
+    "grade": "Lớp 3",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Tự nhiên và Xã hội 3",
+    "icon": "🌱",
+    "desc": "Sách giáo khoa lớp 3 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=3",
+    "id": "lh-025"
+  },
+  {
+    "grade": "Lớp 3",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Đạo đức 3",
+    "icon": "❤️",
+    "desc": "Sách giáo khoa lớp 3 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=3",
+    "id": "lh-026"
+  },
+  {
+    "grade": "Lớp 3",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Âm nhạc 3",
+    "icon": "🎵",
+    "desc": "Sách giáo khoa lớp 3 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=3",
+    "id": "lh-027"
+  },
+  {
+    "grade": "Lớp 3",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Mĩ thuật 3",
+    "icon": "🎨",
+    "desc": "Sách giáo khoa lớp 3 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=3",
+    "id": "lh-028"
+  },
+  {
+    "grade": "Lớp 3",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Công nghệ 3",
+    "icon": "🛠️",
+    "desc": "Sách giáo khoa lớp 3 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=3",
+    "id": "lh-029"
+  },
+  {
+    "grade": "Lớp 3",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Tin học 3",
+    "icon": "💻",
+    "desc": "Sách giáo khoa lớp 3 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=3",
+    "id": "lh-030"
+  },
+  {
+    "grade": "Lớp 3",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Giáo dục thể chất 3",
+    "icon": "🏃",
+    "desc": "Sách giáo khoa lớp 3 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=3",
+    "id": "lh-031"
+  },
+  {
+    "grade": "Lớp 3",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Hoạt động trải nghiệm 3",
+    "icon": "⭐",
+    "desc": "Sách giáo khoa lớp 3 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=3",
+    "id": "lh-032"
+  },
+  {
+    "grade": "Lớp 4",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Tiếng Việt 4 – Tập 1",
+    "icon": "📖",
+    "desc": "Sách giáo khoa lớp 4 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=4",
+    "id": "lh-033"
+  },
+  {
+    "grade": "Lớp 4",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Tiếng Việt 4 – Tập 2",
+    "icon": "📖",
+    "desc": "Sách giáo khoa lớp 4 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=4",
+    "id": "lh-034"
+  },
+  {
+    "grade": "Lớp 4",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Toán 4 – Tập 1",
+    "icon": "🔢",
+    "desc": "Sách giáo khoa lớp 4 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=4",
+    "id": "lh-035"
+  },
+  {
+    "grade": "Lớp 4",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Toán 4 – Tập 2",
+    "icon": "🔢",
+    "desc": "Sách giáo khoa lớp 4 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=4",
+    "id": "lh-036"
+  },
+  {
+    "grade": "Lớp 4",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Khoa học 4",
+    "icon": "🔬",
+    "desc": "Sách giáo khoa lớp 4 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=4",
+    "id": "lh-037"
+  },
+  {
+    "grade": "Lớp 4",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Lịch sử và Địa lí 4",
+    "icon": "🗺️",
+    "desc": "Sách giáo khoa lớp 4 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=4",
+    "id": "lh-038"
+  },
+  {
+    "grade": "Lớp 4",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Đạo đức 4",
+    "icon": "❤️",
+    "desc": "Sách giáo khoa lớp 4 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=4",
+    "id": "lh-039"
+  },
+  {
+    "grade": "Lớp 4",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Tin học 4",
+    "icon": "💻",
+    "desc": "Sách giáo khoa lớp 4 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=4",
+    "id": "lh-040"
+  },
+  {
+    "grade": "Lớp 4",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Công nghệ 4",
+    "icon": "🛠️",
+    "desc": "Sách giáo khoa lớp 4 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=4",
+    "id": "lh-041"
+  },
+  {
+    "grade": "Lớp 4",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Âm nhạc 4",
+    "icon": "🎵",
+    "desc": "Sách giáo khoa lớp 4 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=4",
+    "id": "lh-042"
+  },
+  {
+    "grade": "Lớp 4",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Mĩ thuật 4",
+    "icon": "🎨",
+    "desc": "Sách giáo khoa lớp 4 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=4",
+    "id": "lh-043"
+  },
+  {
+    "grade": "Lớp 4",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Giáo dục thể chất 4",
+    "icon": "🏃",
+    "desc": "Sách giáo khoa lớp 4 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=4",
+    "id": "lh-044"
+  },
+  {
+    "grade": "Lớp 4",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Hoạt động trải nghiệm 4",
+    "icon": "⭐",
+    "desc": "Sách giáo khoa lớp 4 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=4",
+    "id": "lh-045"
+  },
+  {
+    "grade": "Lớp 5",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Tiếng Việt 5 – Tập 1",
+    "icon": "📖",
+    "desc": "Sách giáo khoa lớp 5 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=5",
+    "id": "lh-046"
+  },
+  {
+    "grade": "Lớp 5",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Tiếng Việt 5 – Tập 2",
+    "icon": "📖",
+    "desc": "Sách giáo khoa lớp 5 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=5",
+    "id": "lh-047"
+  },
+  {
+    "grade": "Lớp 5",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Toán 5 – Tập 1",
+    "icon": "🔢",
+    "desc": "Sách giáo khoa lớp 5 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=5",
+    "id": "lh-048"
+  },
+  {
+    "grade": "Lớp 5",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Toán 5 – Tập 2",
+    "icon": "🔢",
+    "desc": "Sách giáo khoa lớp 5 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=5",
+    "id": "lh-049"
+  },
+  {
+    "grade": "Lớp 5",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Khoa học 5",
+    "icon": "🔬",
+    "desc": "Sách giáo khoa lớp 5 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=5",
+    "id": "lh-050"
+  },
+  {
+    "grade": "Lớp 5",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Lịch sử và Địa lí 5",
+    "icon": "🗺️",
+    "desc": "Sách giáo khoa lớp 5 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=5",
+    "id": "lh-051"
+  },
+  {
+    "grade": "Lớp 5",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Đạo đức 5",
+    "icon": "❤️",
+    "desc": "Sách giáo khoa lớp 5 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=5",
+    "id": "lh-052"
+  },
+  {
+    "grade": "Lớp 5",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Tin học 5",
+    "icon": "💻",
+    "desc": "Sách giáo khoa lớp 5 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=5",
+    "id": "lh-053"
+  },
+  {
+    "grade": "Lớp 5",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Công nghệ 5",
+    "icon": "🛠️",
+    "desc": "Sách giáo khoa lớp 5 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=5",
+    "id": "lh-054"
+  },
+  {
+    "grade": "Lớp 5",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Âm nhạc 5",
+    "icon": "🎵",
+    "desc": "Sách giáo khoa lớp 5 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=5",
+    "id": "lh-055"
+  },
+  {
+    "grade": "Lớp 5",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Mĩ thuật 5",
+    "icon": "🎨",
+    "desc": "Sách giáo khoa lớp 5 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=5",
+    "id": "lh-056"
+  },
+  {
+    "grade": "Lớp 5",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Giáo dục thể chất 5",
+    "icon": "🏃",
+    "desc": "Sách giáo khoa lớp 5 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=5",
+    "id": "lh-057"
+  },
+  {
+    "grade": "Lớp 5",
+    "cat": "SGK Kết nối tri thức",
+    "title": "Hoạt động trải nghiệm 5",
+    "icon": "⭐",
+    "desc": "Sách giáo khoa lớp 5 – bộ Kết nối tri thức với cuộc sống.",
+    "url": "https://taphuan.nxbgd.vn/tap-huan?grade=5",
+    "id": "lh-058"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Góc đọc",
+    "title": "Truyện cổ tích Việt Nam",
+    "icon": "📚",
+    "desc": "Tài liệu/học liệu được tuyển chọn hoặc là vị trí chờ bổ sung tài liệu nội bộ.",
+    "url": "https://vi.wikisource.org/",
+    "id": "lh-059"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Góc đọc",
+    "title": "Truyện ngụ ngôn",
+    "icon": "🦊",
+    "desc": "Tài liệu/học liệu được tuyển chọn hoặc là vị trí chờ bổ sung tài liệu nội bộ.",
+    "url": "https://vi.wikisource.org/",
+    "id": "lh-060"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Góc đọc",
+    "title": "Truyện về tình bạn",
+    "icon": "🤝",
+    "desc": "Tài liệu/học liệu được tuyển chọn hoặc là vị trí chờ bổ sung tài liệu nội bộ.",
+    "url": "https://vi.wikisource.org/",
+    "id": "lh-061"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Góc đọc",
+    "title": "Truyện về gia đình",
+    "icon": "❤️",
+    "desc": "Tài liệu/học liệu được tuyển chọn hoặc là vị trí chờ bổ sung tài liệu nội bộ.",
+    "url": "https://vi.wikisource.org/",
+    "id": "lh-062"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Góc đọc",
+    "title": "Thơ thiếu nhi",
+    "icon": "📝",
+    "desc": "Tài liệu/học liệu được tuyển chọn hoặc là vị trí chờ bổ sung tài liệu nội bộ.",
+    "url": "https://vi.wikisource.org/",
+    "id": "lh-063"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Góc đọc",
+    "title": "Danh nhân Việt Nam",
+    "icon": "🌟",
+    "desc": "Tài liệu/học liệu được tuyển chọn hoặc là vị trí chờ bổ sung tài liệu nội bộ.",
+    "url": "https://vi.wikipedia.org/",
+    "id": "lh-064"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Góc đọc",
+    "title": "Khám phá thiên nhiên",
+    "icon": "🌳",
+    "desc": "Tài liệu/học liệu được tuyển chọn hoặc là vị trí chờ bổ sung tài liệu nội bộ.",
+    "url": "https://vi.wikipedia.org/",
+    "id": "lh-065"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Góc đọc",
+    "title": "Vũ trụ và các hành tinh",
+    "icon": "🚀",
+    "desc": "Tài liệu/học liệu được tuyển chọn hoặc là vị trí chờ bổ sung tài liệu nội bộ.",
+    "url": "https://vi.wikipedia.org/",
+    "id": "lh-066"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Góc đọc",
+    "title": "Khoa học vui",
+    "icon": "🔬",
+    "desc": "Tài liệu/học liệu được tuyển chọn hoặc là vị trí chờ bổ sung tài liệu nội bộ.",
+    "url": "https://www.khanacademy.org/",
+    "id": "lh-067"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Góc đọc",
+    "title": "Nhật ký đọc sách",
+    "icon": "📔",
+    "desc": "Tài liệu/học liệu được tuyển chọn hoặc là vị trí chờ bổ sung tài liệu nội bộ.",
+    "url": "#",
+    "id": "lh-068"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Góc đọc",
+    "title": "Thử thách 15 phút đọc sách",
+    "icon": "⏱️",
+    "desc": "Tài liệu/học liệu được tuyển chọn hoặc là vị trí chờ bổ sung tài liệu nội bộ.",
+    "url": "#",
+    "id": "lh-069"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Kỹ năng sống",
+    "title": "Kỹ năng tự phục vụ",
+    "icon": "🌱",
+    "desc": "Tài liệu/học liệu được tuyển chọn hoặc là vị trí chờ bổ sung tài liệu nội bộ.",
+    "url": "#",
+    "id": "lh-070"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Kỹ năng sống",
+    "title": "Kỹ năng giao tiếp",
+    "icon": "💬",
+    "desc": "Tài liệu/học liệu được tuyển chọn hoặc là vị trí chờ bổ sung tài liệu nội bộ.",
+    "url": "#",
+    "id": "lh-071"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Kỹ năng sống",
+    "title": "Kỹ năng làm việc nhóm",
+    "icon": "🤝",
+    "desc": "Tài liệu/học liệu được tuyển chọn hoặc là vị trí chờ bổ sung tài liệu nội bộ.",
+    "url": "#",
+    "id": "lh-072"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Kỹ năng sống",
+    "title": "An toàn giao thông",
+    "icon": "🚸",
+    "desc": "Tài liệu/học liệu được tuyển chọn hoặc là vị trí chờ bổ sung tài liệu nội bộ.",
+    "url": "https://www.moet.gov.vn/",
+    "id": "lh-073"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Kỹ năng sống",
+    "title": "Phòng chống đuối nước",
+    "icon": "🏊",
+    "desc": "Tài liệu/học liệu được tuyển chọn hoặc là vị trí chờ bổ sung tài liệu nội bộ.",
+    "url": "https://www.moet.gov.vn/",
+    "id": "lh-074"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Kỹ năng sống",
+    "title": "Phòng cháy chữa cháy",
+    "icon": "🧯",
+    "desc": "Tài liệu/học liệu được tuyển chọn hoặc là vị trí chờ bổ sung tài liệu nội bộ.",
+    "url": "https://canhsatpccc.gov.vn/",
+    "id": "lh-075"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Kỹ năng sống",
+    "title": "Bảo vệ thông tin cá nhân",
+    "icon": "🔐",
+    "desc": "Tài liệu/học liệu được tuyển chọn hoặc là vị trí chờ bổ sung tài liệu nội bộ.",
+    "url": "https://mic.gov.vn/",
+    "id": "lh-076"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Kỹ năng sống",
+    "title": "Ứng xử văn minh trên Internet",
+    "icon": "🌐",
+    "desc": "Tài liệu/học liệu được tuyển chọn hoặc là vị trí chờ bổ sung tài liệu nội bộ.",
+    "url": "https://mic.gov.vn/",
+    "id": "lh-077"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Kỹ năng sống",
+    "title": "Nhận biết thông tin sai lệch",
+    "icon": "🔎",
+    "desc": "Tài liệu/học liệu được tuyển chọn hoặc là vị trí chờ bổ sung tài liệu nội bộ.",
+    "url": "https://mic.gov.vn/",
+    "id": "lh-078"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Kỹ năng sống",
+    "title": "Bảo vệ môi trường",
+    "icon": "🌳",
+    "desc": "Tài liệu/học liệu được tuyển chọn hoặc là vị trí chờ bổ sung tài liệu nội bộ.",
+    "url": "https://www.unesco.org/",
+    "id": "lh-079"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Kỹ năng sống",
+    "title": "Kỹ năng tự học",
+    "icon": "🎯",
+    "desc": "Tài liệu/học liệu được tuyển chọn hoặc là vị trí chờ bổ sung tài liệu nội bộ.",
+    "url": "#",
+    "id": "lh-080"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Kỹ năng sống",
+    "title": "Kỹ năng thuyết trình",
+    "icon": "🎤",
+    "desc": "Tài liệu/học liệu được tuyển chọn hoặc là vị trí chờ bổ sung tài liệu nội bộ.",
+    "url": "#",
+    "id": "lh-081"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Tin học & STEM",
+    "title": "Scratch – Làm quen lập trình",
+    "icon": "💻",
+    "desc": "Tài liệu/học liệu được tuyển chọn hoặc là vị trí chờ bổ sung tài liệu nội bộ.",
+    "url": "https://scratch.mit.edu/",
+    "id": "lh-082"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Tin học & STEM",
+    "title": "Scratch – Kể chuyện tương tác",
+    "icon": "🎭",
+    "desc": "Tài liệu/học liệu được tuyển chọn hoặc là vị trí chờ bổ sung tài liệu nội bộ.",
+    "url": "https://scratch.mit.edu/",
+    "id": "lh-083"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Tin học & STEM",
+    "title": "Scratch – Trò chơi",
+    "icon": "🎮",
+    "desc": "Tài liệu/học liệu được tuyển chọn hoặc là vị trí chờ bổ sung tài liệu nội bộ.",
+    "url": "https://scratch.mit.edu/",
+    "id": "lh-084"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Tin học & STEM",
+    "title": "Scratch – Hoạt hình",
+    "icon": "🎬",
+    "desc": "Tài liệu/học liệu được tuyển chọn hoặc là vị trí chờ bổ sung tài liệu nội bộ.",
+    "url": "https://scratch.mit.edu/",
+    "id": "lh-085"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Tin học & STEM",
+    "title": "Tìm kiếm thông tin",
+    "icon": "🔎",
+    "desc": "Tài liệu/học liệu được tuyển chọn hoặc là vị trí chờ bổ sung tài liệu nội bộ.",
+    "url": "#",
+    "id": "lh-086"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Tin học & STEM",
+    "title": "Sử dụng bàn phím",
+    "icon": "⌨️",
+    "desc": "Tài liệu/học liệu được tuyển chọn hoặc là vị trí chờ bổ sung tài liệu nội bộ.",
+    "url": "#",
+    "id": "lh-087"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Tin học & STEM",
+    "title": "Soạn thảo văn bản",
+    "icon": "📄",
+    "desc": "Tài liệu/học liệu được tuyển chọn hoặc là vị trí chờ bổ sung tài liệu nội bộ.",
+    "url": "#",
+    "id": "lh-088"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Tin học & STEM",
+    "title": "Tạo bài trình chiếu",
+    "icon": "🖥️",
+    "desc": "Tài liệu/học liệu được tuyển chọn hoặc là vị trí chờ bổ sung tài liệu nội bộ.",
+    "url": "#",
+    "id": "lh-089"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Tin học & STEM",
+    "title": "An toàn tài khoản",
+    "icon": "🔒",
+    "desc": "Tài liệu/học liệu được tuyển chọn hoặc là vị trí chờ bổ sung tài liệu nội bộ.",
+    "url": "#",
+    "id": "lh-090"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Tin học & STEM",
+    "title": "Em làm quen với AI",
+    "icon": "🤖",
+    "desc": "Tài liệu/học liệu được tuyển chọn hoặc là vị trí chờ bổ sung tài liệu nội bộ.",
+    "url": "#",
+    "id": "lh-091"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Tin học & STEM",
+    "title": "Tư duy thuật toán",
+    "icon": "🧩",
+    "desc": "Tài liệu/học liệu được tuyển chọn hoặc là vị trí chờ bổ sung tài liệu nội bộ.",
+    "url": "#",
+    "id": "lh-092"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Tin học & STEM",
+    "title": "STEM – Cầu giấy chịu lực",
+    "icon": "🌉",
+    "desc": "Tài liệu/học liệu được tuyển chọn hoặc là vị trí chờ bổ sung tài liệu nội bộ.",
+    "url": "#",
+    "id": "lh-093"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Tin học & STEM",
+    "title": "STEM – Máy bay giấy",
+    "icon": "✈️",
+    "desc": "Tài liệu/học liệu được tuyển chọn hoặc là vị trí chờ bổ sung tài liệu nội bộ.",
+    "url": "#",
+    "id": "lh-094"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Tin học & STEM",
+    "title": "STEM – Vườn cây nhỏ",
+    "icon": "🌱",
+    "desc": "Tài liệu/học liệu được tuyển chọn hoặc là vị trí chờ bổ sung tài liệu nội bộ.",
+    "url": "#",
+    "id": "lh-095"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Tin học & STEM",
+    "title": "STEM – Lọc nước mô phỏng",
+    "icon": "💧",
+    "desc": "Tài liệu/học liệu được tuyển chọn hoặc là vị trí chờ bổ sung tài liệu nội bộ.",
+    "url": "#",
+    "id": "lh-096"
+  },
+  {
+    "grade": "Giáo viên",
+    "cat": "Giáo viên",
+    "title": "Hướng dẫn sử dụng SGK – NXB Giáo dục",
+    "icon": "👩‍🏫",
+    "desc": "Tài liệu/học liệu được tuyển chọn hoặc là vị trí chờ bổ sung tài liệu nội bộ.",
+    "url": "https://taphuan.nxbgd.vn/",
+    "id": "lh-097"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Góc đọc",
+    "title": "Những câu chuyện về lòng dũng cảm",
+    "icon": "🦁",
+    "desc": "Tài liệu/học liệu bổ sung cho kho sách điện tử của nhà trường.",
+    "url": "#",
+    "id": "lh-098"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Góc đọc",
+    "title": "Em yêu sách – sổ tay đọc sách",
+    "icon": "📚",
+    "desc": "Tài liệu/học liệu bổ sung cho kho sách điện tử của nhà trường.",
+    "url": "#",
+    "id": "lh-099"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Kỹ năng sống",
+    "title": "Kỹ năng quản lý thời gian",
+    "icon": "⏰",
+    "desc": "Tài liệu/học liệu bổ sung cho kho sách điện tử của nhà trường.",
+    "url": "#",
+    "id": "lh-100"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Kỹ năng sống",
+    "title": "Kỹ năng giải quyết mâu thuẫn",
+    "icon": "🤝",
+    "desc": "Tài liệu/học liệu bổ sung cho kho sách điện tử của nhà trường.",
+    "url": "#",
+    "id": "lh-101"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Tin học & STEM",
+    "title": "STEM – Cầu thang giấy",
+    "icon": "🏗️",
+    "desc": "Tài liệu/học liệu bổ sung cho kho sách điện tử của nhà trường.",
+    "url": "#",
+    "id": "lh-102"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Tin học & STEM",
+    "title": "STEM – Đèn pin đơn giản",
+    "icon": "🔦",
+    "desc": "Tài liệu/học liệu bổ sung cho kho sách điện tử của nhà trường.",
+    "url": "#",
+    "id": "lh-103"
+  },
+  {
+    "grade": "Chung",
+    "cat": "Tin học & STEM",
+    "title": "Thực hành bảo vệ mật khẩu",
+    "icon": "🔑",
+    "desc": "Tài liệu/học liệu bổ sung cho kho sách điện tử của nhà trường.",
+    "url": "#",
+    "id": "lh-104"
+  },
+  {
+    "grade": "Giáo viên",
+    "cat": "Giáo viên",
+    "title": "Kho phiếu học tập lớp 1–2",
+    "icon": "📋",
+    "desc": "Tài liệu/học liệu bổ sung cho kho sách điện tử của nhà trường.",
+    "url": "#",
+    "id": "lh-105"
+  },
+  {
+    "grade": "Giáo viên",
+    "cat": "Giáo viên",
+    "title": "Kho phiếu học tập lớp 3–5",
+    "icon": "📋",
+    "desc": "Tài liệu/học liệu bổ sung cho kho sách điện tử của nhà trường.",
+    "url": "#",
+    "id": "lh-106"
+  },
+  {
+    "grade": "Giáo viên",
+    "cat": "Giáo viên",
+    "title": "Mẫu kế hoạch hoạt động đọc sách",
+    "icon": "📖",
+    "desc": "Tài liệu/học liệu bổ sung cho kho sách điện tử của nhà trường.",
+    "url": "#",
+    "id": "lh-107"
+  }
+]
